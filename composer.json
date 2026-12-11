@@ -1,0 +1,38 @@
+{
+    "name": "latinpay/ltp-payments-for-woocommerce",
+    "description": "LTP Payments for WooCommerce, plugin de LatinPay S.A.C.: cobro con código de pago y confirmación por webhook.",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "keywords": [
+        "latinpay",
+        "woocommerce",
+        "wordpress",
+        "pagos",
+        "webhooks"
+    ],
+    "require": {
+        "php": ">=8.2",
+        "ext-json": "*",
+        "ext-sodium": "*",
+        "latinpay/latinpay-php": "@dev"
+    },
+    "autoload": {
+        "psr-4": {
+            "LTPPayments\\WooCommerce\\": "src/"
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "platform-check": false,
+        "process-timeout": 900,
+        "autoloader-suffix": "41367e18fe6ec66a91022a7786cda669"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "scripts-descriptions": {
+        "test:wordpress": "Prueba de humo del ZIP (armado con tools/packaging) en un WordPress real con podman.",
+        "wordpress": "Tienda WooCommerce local https con correo (subir | parar)."
+    }
+}

@@ -1,0 +1,1132 @@
+# Copyright (C) 2026 LatinPay S.A.C.
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: LTP Payments for WooCommerce 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ltp-payments-for-woocommerce\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: ltp-payments-for-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: ltp-payments-for-woocommerce.php
+msgid "LTP Payments for WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+#: ltp-payments-for-woocommerce.php
+msgid "Accept payments with LatinPay payment codes and receive the confirmation by webhook. Connects to the LatinPay S.A.C. payment service."
+msgstr ""
+
+#. Author of the plugin
+#: ltp-payments-for-woocommerce.php
+msgid "LatinPay S.A.C."
+msgstr ""
+
+#. Author URI of the plugin
+#: ltp-payments-for-woocommerce.php
+msgid "https://latinpay.pe"
+msgstr ""
+
+#. translators: %s: versión de PHP del servidor.
+#: ltp-payments-for-woocommerce.php:119
+#: src/Environment/FindingMessages.php:21
+#, php-format
+msgid "LTP Payments necesita PHP 8.2 o superior; tu servidor usa %s."
+msgstr ""
+
+#. translators: %s: versión de WordPress.
+#: ltp-payments-for-woocommerce.php:122
+#: src/Environment/FindingMessages.php:24
+#, php-format
+msgid "LTP Payments necesita WordPress 6.6 o superior; tu sitio usa %s."
+msgstr ""
+
+#: ltp-payments-for-woocommerce.php:124
+msgid "LTP Payments necesita las funciones de sodium de PHP y no están disponibles en este servidor."
+msgstr ""
+
+#: ltp-payments-for-woocommerce.php:126
+msgid "LTP Payments necesita que WooCommerce esté instalado y activo."
+msgstr ""
+
+#. translators: %s: versión de WooCommerce.
+#: ltp-payments-for-woocommerce.php:129
+#: src/Environment/FindingMessages.php:27
+#, php-format
+msgid "LTP Payments necesita WooCommerce 8.2 o superior; tu tienda usa %s."
+msgstr ""
+
+#: ltp-payments-for-woocommerce.php:131
+msgid "Faltan las dependencias del plugin (vendor/autoload.php). Reinstálalo desde un paquete completo."
+msgstr ""
+
+#: ltp-payments-for-woocommerce.php:134
+msgid "LTP Payments no puede iniciarse en este servidor."
+msgstr ""
+
+#: ltp-payments-for-woocommerce.php:151
+#: src/Environment/NoticeView.php:29
+msgid "LTP Payments for WooCommerce:"
+msgstr ""
+
+#: src/Checkout/Gateway.php:113
+msgid "Acepta pagos en soles y dólares mediante códigos de pago bancarios emitidos con LatinPay."
+msgstr ""
+
+#: src/Checkout/Gateway.php:164
+msgid "Activar / Desactivar"
+msgstr ""
+
+#: src/Checkout/Gateway.php:165
+msgid "Activar pasarela de pago LatinPay"
+msgstr ""
+
+#: src/Checkout/Gateway.php:170
+#: src/Settings/Settings.php:114
+msgid "Título"
+msgstr ""
+
+#: src/Checkout/Gateway.php:172
+msgid "Título que ve el cliente en el checkout."
+msgstr ""
+
+#: src/Checkout/Gateway.php:173
+msgid "Pago con código bancario (LatinPay)"
+msgstr ""
+
+#: src/Checkout/Gateway.php:176
+#: src/Settings/Settings.php:121
+msgid "Descripción"
+msgstr ""
+
+#: src/Checkout/Gateway.php:178
+msgid "Descripción que ve el cliente en el checkout."
+msgstr ""
+
+#: src/Checkout/Gateway.php:179
+msgid "Paga desde tu banca móvil, por internet o en agentes con el código emitido al finalizar el pedido."
+msgstr ""
+
+#: src/Checkout/Gateway.php:300
+msgid "Carné de extranjería"
+msgstr ""
+
+#: src/Checkout/Gateway.php:303
+msgid "Selecciona"
+msgstr ""
+
+#: src/Checkout/Gateway.php:311
+msgid "obligatorio"
+msgstr ""
+
+#: src/Checkout/Gateway.php:315
+msgid "(opcional)"
+msgstr ""
+
+#: src/Checkout/Gateway.php:327
+msgid "Documento"
+msgstr ""
+
+#: src/Checkout/Gateway.php:336
+msgid "Número de documento"
+msgstr ""
+
+#. translators: %s: número del pedido cuyo código de pago se reutiliza.
+#: src/Checkout/Gateway.php:416
+#, php-format
+msgid "LatinPay: Se reutilizó el código de pago del pedido #%s. Este pedido se cancela para no dejarlo pendiente sin cobro."
+msgstr ""
+
+#. translators: %s: moneda e importe límite.
+#: src/Checkout/Gateway.php:471
+#, php-format
+msgid "obligatorio si tu compra supera %s"
+msgstr ""
+
+#: src/Checkout/Gateway.php:497
+msgid "No se encontró el pedido a procesar."
+msgstr ""
+
+#. translators: 1: código de pago, 2: fecha y hora de vencimiento.
+#: src/Checkout/Gateway.php:692
+#, php-format
+msgid "LatinPay: Código de pago generado exitosamente: %1$s (vence el %2$s)."
+msgstr ""
+
+#: src/Checkout/Gateway.php:717
+msgid "No pudimos confirmar la respuesta de LatinPay. Por favor, reintenta la confirmación del pedido."
+msgstr ""
+
+#: src/Checkout/Gateway.php:740
+msgid "El servicio de cobros está temporalmente ocupado. Por favor, reintenta en unos instantes."
+msgstr ""
+
+#: src/Checkout/Gateway.php:749
+msgid "No se pudo procesar el cobro debido a que supera el cupo asignado a la tienda."
+msgstr ""
+
+#: src/Checkout/Gateway.php:761
+msgid "El método de pago LatinPay requiere mantenimiento. Por favor, elige otro medio o avisa al administrador."
+msgstr ""
+
+#: src/Checkout/Gateway.php:771
+msgid "El servicio LatinPay no está disponible en este momento. Por favor, reintenta más tarde."
+msgstr ""
+
+#: src/Checkout/Gateway.php:788
+msgid "Ocurrió un error inesperado al procesar el cobro con LatinPay."
+msgstr ""
+
+#: src/Connection/ConnectionAdmin.php:187
+#: src/Environment/Environment.php:192
+msgid "No tienes permiso para hacer esto."
+msgstr ""
+
+#: src/Connection/ConnectionMessages.php:13
+msgid "Sin conectar"
+msgstr ""
+
+#: src/Connection/ConnectionMessages.php:14
+msgid "Conectada"
+msgstr ""
+
+#: src/Connection/ConnectionMessages.php:15
+msgid "Conectada, verificando webhook"
+msgstr ""
+
+#: src/Connection/ConnectionMessages.php:16
+msgid "Hay que reconectar"
+msgstr ""
+
+#: src/Connection/ConnectionMessages.php:17
+msgid "Revocada desde el Portal"
+msgstr ""
+
+#: src/Connection/ConnectionMessages.php:18
+msgid "Modo seguro (cambió la dirección del sitio)"
+msgstr ""
+
+#: src/Connection/ConnectionMessages.php:26
+msgid "Llave cifrada con la constante LATINPAY_ENCRYPTION_KEY de wp-config.php."
+msgstr ""
+
+#: src/Connection/ConnectionMessages.php:27
+msgid "Llave cifrada con la variable de entorno LATINPAY_ENCRYPTION_KEY."
+msgstr ""
+
+#: src/Connection/ConnectionMessages.php:28
+msgid "Llave cifrada con las claves y salts de WordPress. Se recomienda definir LATINPAY_ENCRYPTION_KEY en wp-config.php."
+msgstr ""
+
+#: src/Connection/ConnectionMessages.php:29
+msgid "No hay ningún secreto para cifrar la llave: define LATINPAY_ENCRYPTION_KEY en wp-config.php."
+msgstr ""
+
+#: src/Connection/ConnectionMessages.php:36
+msgid "La conexión con LatinPay ya no sirve (la llave guardada no se puede usar o venció). El método de pago está oculto hasta que vuelvas a conectar la tienda."
+msgstr ""
+
+#: src/Connection/ConnectionMessages.php:37
+msgid "LatinPay revocó la credencial de esta tienda desde el Portal. El método de pago está oculto; los cobros ya emitidos se siguen confirmando hasta que venzan."
+msgstr ""
+
+#: src/Connection/ConnectionMessages.php:38
+msgid "La tienda ya está conectada. Falta recibir el aviso de prueba de LatinPay en la dirección de webhooks de esta tienda; hasta entonces el método de pago no se ofrece. Si tarda más de unos minutos, revisa que ningún cortafuegos o caché bloquee /wp-json/ltp-payments/v1/webhook."
+msgstr ""
+
+#: src/Connection/ConnectionMessages.php:39
+msgid "Esta tienda cambió de dirección (clon o migración). Por seguridad LatinPay no cobra hasta que la vuelvas a conectar."
+msgstr ""
+
+#. translators: %d: días que faltan para que venza la credencial.
+#: src/Connection/ConnectionMessages.php:42
+#, php-format
+msgid "La credencial de LatinPay de esta tienda vence en %d día. Vuelve a conectar la tienda para renovarla."
+msgid_plural "La credencial de LatinPay de esta tienda vence en %d días. Vuelve a conectar la tienda para renovarla."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Connection/ConnectionMessages.php:58
+msgid "Tienda desconectada de LatinPay en este sitio. La llave local se borró y el método de pago se deshabilitó. La tienda sigue registrada en tu Portal de LatinPay: revócala allí si ya no la usas."
+msgstr ""
+
+#: src/Connection/ConnectionMessages.php:59
+msgid "Tienda conectada con LatinPay. Falta recibir el aviso de prueba de LatinPay para empezar a cobrar; suele llegar en unos segundos."
+msgstr ""
+
+#: src/Connection/ConnectionMessages.php:60
+msgid "No se pudo comprobar que la respuesta del Portal corresponda a esta solicitud. No se conectó nada: vuelve a pulsar «Conectar con LatinPay»."
+msgstr ""
+
+#: src/Connection/ConnectionMessages.php:61
+msgid "Rechazaste la conexión en el Portal de LatinPay. La tienda no se conectó."
+msgstr ""
+
+#: src/Connection/ConnectionMessages.php:62
+msgid "El código de autorización venció, ya se usó o no corresponde a esta tienda. Vuelve a pulsar «Conectar con LatinPay»."
+msgstr ""
+
+#: src/Connection/ConnectionMessages.php:63
+msgid "El Portal rechazó la prueba de la llave. Suele deberse a que la hora del servidor de la tienda está desfasada: corrígela y vuelve a conectar."
+msgstr ""
+
+#: src/Connection/ConnectionMessages.php:64
+msgid "Tu comercio aún no puede conectar tiendas: debe estar verificado en LatinPay."
+msgstr ""
+
+#: src/Connection/ConnectionMessages.php:65
+msgid "El Portal pide esperar un momento. Espera unos segundos y pega el código en el campo de abajo (si no han pasado 10 minutos)."
+msgstr ""
+
+#: src/Connection/ConnectionMessages.php:66
+msgid "El Portal de LatinPay no está disponible ahora. Vuelve a conectar la tienda más tarde."
+msgstr ""
+
+#: src/Connection/ConnectionMessages.php:67
+msgid "No hubo respuesta del Portal a tiempo y no se sabe si el código se usó. Vuelve a pulsar «Conectar con LatinPay»."
+msgstr ""
+
+#: src/Connection/ConnectionMessages.php:68
+msgid "No hay una conexión en curso o pasaron sus 30 minutos. Vuelve a pulsar «Conectar con LatinPay»."
+msgstr ""
+
+#: src/Connection/ConnectionMessages.php:69
+msgid "El código está vacío o no se copió bien. Pégalo de nuevo, tal como lo muestra el Portal."
+msgstr ""
+
+#: src/Connection/ConnectionMessages.php:70
+msgid "Para conectar, la tienda debe usar https y la misma dirección para el sitio, el administrador y la API de WordPress."
+msgstr ""
+
+#: src/Connection/ConnectionMessages.php:71
+msgid "No hay con qué cifrar la llave de la tienda. Define LATINPAY_ENCRYPTION_KEY en wp-config.php (o las claves de seguridad de WordPress) y vuelve a conectar."
+msgstr ""
+
+#: src/Connection/ConnectionMessages.php:72
+msgid "La conexión no se completó por una respuesta inesperada. Vuelve a intentarlo; si se repite, contacta con LatinPay."
+msgstr ""
+
+#. translators: %s: dirección del Portal de desarrollo.
+#: src/Connection/ConnectionMessages.php:82
+#, php-format
+msgid "LTP Payments está en MODO DESARROLLO (constantes LATINPAY_DEV_* en wp-config.php) y se conecta con %s. Nunca uses esto en una tienda real: quita esas constantes."
+msgstr ""
+
+#: src/Connection/OutcomeTranslator.php:90
+#: src/Orders/PayerDocument.php:41
+msgid "Debes ingresar un tipo y número de documento válido para pagar con LatinPay."
+msgstr ""
+
+#. translators: %s: dirección de LatinPay.
+#: src/Environment/Environment.php:74
+#, php-format
+msgid "Al pagar con LatinPay, esta tienda comparte datos personales del comprador con LatinPay (%s), que emite el código de pago bancario y valida la transacción. El plugin no envía datos a ningún otro tercero."
+msgstr ""
+
+#. translators: 1: dirección del Portal de LatinPay. 2: dirección de la API de LatinPay.
+#: src/Environment/Environment.php:80
+#, php-format
+msgid "Portal de LatinPay (%1$s) y su API (%2$s): solo para conectar la tienda con la cuenta del comercio. Lo hace un administrador y no se envían datos del comprador."
+msgstr ""
+
+#. translators: %s: dirección habitual de la API de cobros de LatinPay.
+#: src/Environment/Environment.php:86
+#, php-format
+msgid "API de cobros de LatinPay (su dirección la fija LatinPay al conectar la tienda; normalmente %s): cuando el comprador elige LatinPay y confirma el pedido se crea el cobro. Se envían el importe, la moneda, la descripción (con el número de pedido), la referencia interna del pedido y las fechas de vencimiento; y del comprador, su nombre y, si los proporciona, su correo electrónico, teléfono, tipo de documento (DNI, RUC o CE) y número de documento."
+msgstr ""
+
+#: src/Environment/Environment.php:89
+msgid "Página de pago de LatinPay: se muestra incrustada (en un iframe) en la página de agradecimiento y en «Ver pedido». Al cargarla, LatinPay recibe los datos habituales de una visita web, como la dirección IP y el navegador del comprador."
+msgstr ""
+
+#: src/Environment/Environment.php:91
+msgid "LatinPay avisa a la tienda del resultado del pago mediante un webhook firmado: la tienda no consulta periódicamente el estado de los pagos. Solo cuando hace falta verificar un aviso, la tienda pide a LatinPay sus llaves públicas de firma, sin enviar datos del comprador ni del pedido."
+msgstr ""
+
+#: src/Environment/Environment.php:93
+msgid "Qué se guarda en esta tienda: el tipo y el número de documento del pagador, en el pedido; en tablas propias, los cobros (importes, estados, código de pago y el cuerpo enviado a LatinPay, que incluye los datos del pagador y se borra al confirmarse el pago o por retención, a los 14 días), los pagos recibidos, los eventos y las alertas; y las credenciales de conexión con LatinPay, cifradas. Los datos del pagador se incluyen en las herramientas de exportación y borrado de datos personales de WordPress."
+msgstr ""
+
+#. translators: 1: enlace a los términos de servicio de LatinPay. 2: enlace a la política de privacidad de LatinPay.
+#: src/Environment/Environment.php:97
+#, php-format
+msgid "Términos de servicio de LatinPay: %1$s. Política de privacidad de LatinPay: %2$s."
+msgstr ""
+
+#: src/Environment/Environment.php:198
+msgid "Aviso no válido."
+msgstr ""
+
+#: src/Environment/Environment.php:224
+msgid "Requisitos de LTP Payments"
+msgstr ""
+
+#: src/Environment/FindingMessages.php:29
+msgid "Las claves y salts de wp-config.php no están definidas (o siguen con el texto de ejemplo), así que WordPress usa unas guardadas en la base de datos, la misma donde LatinPay guarda la llave privada cifrada. Define la constante LATINPAY_ENCRYPTION_KEY en wp-config.php (o la variable de entorno del mismo nombre) con un secreto largo y aleatorio, y vuelve a conectar la tienda."
+msgstr ""
+
+#: src/Environment/FindingMessages.php:31
+msgid "Activa la extensión sodium de PHP: firmar y verificar es más lento con la emulación de WordPress."
+msgstr ""
+
+#. translators: 1: rama de PHP, 2: fecha.
+#: src/Environment/FindingMessages.php:36
+#, php-format
+msgid "PHP %1$s ya no recibe actualizaciones de seguridad desde el %2$s. Migra a PHP 8.3 o superior."
+msgstr ""
+
+#. translators: 1: rama de PHP, 2: fecha.
+#: src/Environment/FindingMessages.php:40
+#, php-format
+msgid "PHP %1$s dejará de recibir actualizaciones de seguridad el %2$s. Migra a PHP 8.3 o superior."
+msgstr ""
+
+#: src/Environment/SiteHealthResult.php:33
+msgid "El servidor cumple los requisitos de LTP Payments"
+msgstr ""
+
+#: src/Environment/SiteHealthResult.php:36
+msgid "PHP, WordPress, WooCommerce y sodium cumplen lo que necesita el plugin."
+msgstr ""
+
+#: src/Environment/SiteHealthResult.php:44
+msgid "El servidor no cumple los requisitos de LTP Payments"
+msgstr ""
+
+#: src/Environment/SiteHealthResult.php:45
+msgid "El servidor cumple los requisitos de LatinPay, con avisos"
+msgstr ""
+
+#: src/Instructions/Instructions.php:346
+msgid "Paga tu pedido con LatinPay"
+msgstr ""
+
+#: src/Instructions/Instructions.php:395
+msgid "INSTRUCCIONES DE PAGO LATINPAY"
+msgstr ""
+
+#: src/Instructions/Instructions.php:396
+msgid "Código de pago: "
+msgstr ""
+
+#: src/Instructions/Instructions.php:397
+msgid "Monto a pagar: "
+msgstr ""
+
+#: src/Instructions/Instructions.php:398
+msgid "Vence el: "
+msgstr ""
+
+#: src/Instructions/Instructions.php:417
+msgid "Instrucciones para pagar tu pedido con LatinPay"
+msgstr ""
+
+#: src/Instructions/Instructions.php:418
+msgid "Tu código de pago ha sido generado. Puedes pagar a través de tu banca por internet, banca móvil o agentes autorizados."
+msgstr ""
+
+#: src/Instructions/Instructions.php:421
+msgid "Código de pago CIP / LatinPay"
+msgstr ""
+
+#: src/Instructions/Instructions.php:426
+msgid "Código copiado al portapapeles."
+msgstr ""
+
+#: src/Instructions/Instructions.php:427
+msgid "Copiar código"
+msgstr ""
+
+#: src/Instructions/Instructions.php:431
+msgid "Monto exacto a pagar:"
+msgstr ""
+
+#: src/Instructions/Instructions.php:432
+msgid "Pagar antes de:"
+msgstr ""
+
+#: src/Instructions/Instructions.php:433
+msgid "Dónde pagar:"
+msgstr ""
+
+#: src/Instructions/Instructions.php:433
+msgid "En la sección «Pago de Servicios» o «Recaudación» de tu banco (BCP, BBVA, Interbank, Scotiabank, BanBif, etc.) buscando LatinPay o PagoEfectivo."
+msgstr ""
+
+#: src/Instructions/Instructions.php:437
+msgid "Abrir la página de pago"
+msgstr ""
+
+#: src/Instructions/Instructions.php:452
+msgid "Código de pago LatinPay"
+msgstr ""
+
+#: src/Instructions/Instructions.php:453
+msgid "Código:"
+msgstr ""
+
+#: src/Instructions/Instructions.php:454
+msgid "Monto exacto:"
+msgstr ""
+
+#: src/Instructions/Instructions.php:455
+msgid "Vence el:"
+msgstr ""
+
+#: src/Instructions/Instructions.php:456
+msgid "Paga en tu banca por internet, app móvil o agentes autorizados buscando el servicio LatinPay con tu código."
+msgstr ""
+
+#: src/Orders/AlertMessages.php:13
+msgid "Importe del pago no coincide con el pedido"
+msgstr ""
+
+#: src/Orders/AlertMessages.php:14
+msgid "Posible doble pago recibido"
+msgstr ""
+
+#: src/Orders/AlertMessages.php:15
+msgid "Pago recibido en pedido cerrado o cancelado"
+msgstr ""
+
+#: src/Orders/AlertMessages.php:16
+msgid "Pago recibido sin pedido asociado (huérfano)"
+msgstr ""
+
+#: src/Orders/AlertMessages.php:17
+msgid "Se pagó un código de cobro anterior (reemplazado)"
+msgstr ""
+
+#: src/Orders/AlertMessages.php:18
+msgid "Reversa recibida en pedido pagado"
+msgstr ""
+
+#: src/Orders/AlertMessages.php:19
+msgid "Reversa recibida en pedido ya entregado/completado"
+msgstr ""
+
+#: src/Orders/AlertMessages.php:20
+msgid "Reversa recibida en pedido cerrado"
+msgstr ""
+
+#: src/Orders/AlertMessages.php:21
+msgid "Código vencido sin confirmación de pago"
+msgstr ""
+
+#: src/Orders/AlertMessages.php:22
+msgid "Total o moneda modificado con cobro activo"
+msgstr ""
+
+#: src/Orders/AlertMessages.php:23
+msgid "Pedido cerrado con cobro activo"
+msgstr ""
+
+#: src/Orders/AlertMessages.php:24
+msgid "Límite de peticiones alcanzado en LatinPay"
+msgstr ""
+
+#: src/Orders/AlertMessages.php:25
+msgid "Cupo de cobros excedido en LatinPay"
+msgstr ""
+
+#: src/Orders/AlertMessages.php:26
+msgid "Servicio LatinPay no disponible al crear cobro"
+msgstr ""
+
+#: src/Orders/AlertMessages.php:27
+msgid "Credencial de LatinPay rechazada: requiere reconectar"
+msgstr ""
+
+#: src/Orders/AlertMessages.php:28
+msgid "El aviso de pago no corresponde a la referencia del pedido"
+msgstr ""
+
+#: src/Orders/AlertMessages.php:29
+msgid "Pago recibido con la tienda desconectada de LatinPay"
+msgstr ""
+
+#: src/Orders/AlertMessages.php:30
+msgid "Aviso de LatinPay sin aplicar desde hace más de 24 horas"
+msgstr ""
+
+#. translators: 1: monto recibido, 2: monto esperado.
+#: src/Orders/AlertMessages.php:46
+#, php-format
+msgid "Se recibió un pago de %1$s pero el pedido esperaba %2$s. El pedido se mantuvo en espera."
+msgstr ""
+
+#: src/Orders/AlertMessages.php:47
+msgid "monto recibido"
+msgstr ""
+
+#: src/Orders/AlertMessages.php:48
+msgid "monto esperado"
+msgstr ""
+
+#. translators: %s: ID del pago.
+#: src/Orders/AlertMessages.php:52
+#, php-format
+msgid "Llegó una confirmación de pago (ID: %s) para un pedido que ya figuraba como pagado."
+msgstr ""
+
+#. translators: %s: ID del pago.
+#: src/Orders/AlertMessages.php:57
+#, php-format
+msgid "Llegó un pago (ID: %s) para un pedido cancelado o cerrado. El pedido no se resucita automáticamente."
+msgstr ""
+
+#. translators: %s: ID del pago.
+#: src/Orders/AlertMessages.php:62
+#, php-format
+msgid "Se recibió el pago (ID: %s) pero no se encontró el pedido correspondiente en la tienda."
+msgstr ""
+
+#. translators: %s: ID del pago.
+#: src/Orders/AlertMessages.php:67
+#, php-format
+msgid "El cliente pagó el código anterior reemplazado (ID pago: %s). El pedido correspondiente fue completado; verifique si existe otro pedido duplicado."
+msgstr ""
+
+#. translators: %s: ID del pago.
+#: src/Orders/AlertMessages.php:72
+#, php-format
+msgid "Se recibió una reversa (ID pago: %s) para un pedido en procesamiento. Se cambió el estado a «En espera»."
+msgstr ""
+
+#. translators: %s: ID del pago.
+#: src/Orders/AlertMessages.php:77
+#, php-format
+msgid "Se recibió una reversa (ID pago: %s) para un pedido completado (entregado). Revise el caso con el cliente."
+msgstr ""
+
+#. translators: %s: ID del pago.
+#: src/Orders/AlertMessages.php:82
+#, php-format
+msgid "Se recibió una reversa (ID pago: %s) para un pedido que ya estaba cerrado o cancelado."
+msgstr ""
+
+#: src/Orders/AlertMessages.php:85
+msgid "El código de cobro venció sin confirmación de pago. El pedido se conserva en espera para revisión manual."
+msgstr ""
+
+#. translators: 1: monto esperado, 2: monto recibido.
+#: src/Orders/AlertMessages.php:88
+#, php-format
+msgid "Se detectó un cambio en el total o moneda del pedido (esperado: %1$s, actual: %2$s) mientras existía un código de cobro activo."
+msgstr ""
+
+#: src/Orders/AlertMessages.php:92
+msgid "El pedido fue cancelado o enviado a papelera mientras el código de cobro seguía vigente."
+msgstr ""
+
+#: src/Orders/AlertMessages.php:93
+msgid "Core rechazó la creación del cobro por exceder el límite de peticiones por minuto."
+msgstr ""
+
+#: src/Orders/AlertMessages.php:94
+msgid "Core rechazó la creación del cobro por superar el cupo de monto o deudas diarias asignado."
+msgstr ""
+
+#: src/Orders/AlertMessages.php:96
+msgid "LatinPay rechazó la credencial de la tienda. Se debe reconectar en los ajustes del plugin."
+msgstr ""
+
+#. translators: 1: ID del pago, 2: referencia que trae el aviso, 3: referencia del cobro guardado.
+#: src/Orders/AlertMessages.php:99
+#, php-format
+msgid "El aviso de pago (ID: %1$s) trae la referencia «%2$s», distinta de la del cobro guardado («%3$s»). El pedido no se completó y queda en espera para revisión."
+msgstr ""
+
+#. translators: %s: ID del pago.
+#: src/Orders/AlertMessages.php:106
+#, php-format
+msgid "Llegó un pago (ID: %s) de un cobro sin pagar mientras la tienda estaba desconectada de LatinPay. Revise el pedido y vuelva a conectar la tienda."
+msgstr ""
+
+#. translators: 1: ID del aviso, 2: tipo de aviso, 3: ID del cobro en LatinPay.
+#: src/Orders/AlertMessages.php:111
+#, php-format
+msgid "El aviso %1$s (%2$s) llegó antes de que su cobro quedara enlazado y lleva más de 24 horas sin poder aplicarse. Se reintenta cada día; revise el cobro %3$s."
+msgstr ""
+
+#. translators: 1: monto recibido, 2: ID del pago.
+#: src/Orders/AlertMessages.php:128
+#, php-format
+msgid "LatinPay: Pago confirmado por %1$s (ID de pago: %2$s)."
+msgstr ""
+
+#. translators: 1: monto recibido, 2: monto esperado, 3: ID del pago.
+#: src/Orders/AlertMessages.php:134
+#, php-format
+msgid "LatinPay [Alerta]: Importe distinto. Se recibió %1$s (esperado: %2$s, ID de pago: %3$s). El pedido se retiene en espera."
+msgstr ""
+
+#. translators: %s: ID del pago.
+#: src/Orders/AlertMessages.php:141
+#, php-format
+msgid "LatinPay [Alerta]: Posible doble pago recibido (ID de pago: %s) en un pedido ya pagado."
+msgstr ""
+
+#. translators: 1: ID del pago, 2: monto recibido.
+#: src/Orders/AlertMessages.php:146
+#, php-format
+msgid "LatinPay [Alerta]: Pago recibido (ID de pago: %1$s, monto: %2$s) en un pedido cerrado/cancelado. No se resucita."
+msgstr ""
+
+#. translators: %s: ID del pago.
+#: src/Orders/AlertMessages.php:152
+#, php-format
+msgid "LatinPay [Alerta]: Pago recibido sin pedido asociado (ID de pago: %s)."
+msgstr ""
+
+#. translators: %s: ID del pago.
+#: src/Orders/AlertMessages.php:157
+#, php-format
+msgid "LatinPay: Se pagó el código reemplazado de este pedido (ID de pago: %s). Pedido completado. Verifique posible cobro duplicado."
+msgstr ""
+
+#. translators: %s: ID del pago.
+#: src/Orders/AlertMessages.php:162
+#, php-format
+msgid "LatinPay: Se recibió aviso de reversa antes del pago (ID de pago: %s). Registrado en el libro de pagos."
+msgstr ""
+
+#. translators: %s: ID del pago.
+#: src/Orders/AlertMessages.php:167
+#, php-format
+msgid "LatinPay [Alerta]: Reversa recibida (ID de pago: %s). El pedido pasa a «En espera»."
+msgstr ""
+
+#. translators: %s: ID del pago.
+#: src/Orders/AlertMessages.php:172
+#, php-format
+msgid "LatinPay [Alerta]: Reversa recibida (ID de pago: %s) en un pedido ya completado/entregado."
+msgstr ""
+
+#. translators: %s: ID del pago.
+#: src/Orders/AlertMessages.php:177
+#, php-format
+msgid "LatinPay [Alerta]: Reversa recibida (ID de pago: %s) en un pedido cerrado."
+msgstr ""
+
+#: src/Orders/AlertMessages.php:180
+msgid "LatinPay: El cobro venció según Core (receivable.expired). Pedido cancelado y stock repuesto."
+msgstr ""
+
+#: src/Orders/AlertMessages.php:181
+msgid "LatinPay: El cobro fue cancelado en LatinPay (receivable.cancelled). Pedido cancelado."
+msgstr ""
+
+#: src/Orders/AlertMessages.php:182
+msgid "LatinPay: Core borró el cobro (receivable.deleted). Pedido cancelado y stock repuesto."
+msgstr ""
+
+#: src/Orders/AlertMessages.php:183
+msgid "LatinPay: Core programó el borrado de este cobro (receivable.deletion_scheduled). El código ya no se reutiliza; el pedido sigue en espera hasta que Core confirme el borrado."
+msgstr ""
+
+#: src/Orders/AlertMessages.php:184
+msgid "LatinPay: Aviso de cobro vencido/cancelado recibido, pero el pedido ya figura como pagado. Se mantiene el estado."
+msgstr ""
+
+#: src/Orders/AlertMessages.php:185
+msgid "LatinPay: Aviso de cobro vencido/cancelado recibido para un pedido que ya estaba cerrado."
+msgstr ""
+
+#: src/Orders/AlertMessages.php:186
+msgid "LatinPay: Aviso recibido sin acción requerida."
+msgstr ""
+
+#. translators: 1: ID del pago, 2: referencia que trae el aviso, 3: referencia del cobro guardado.
+#: src/Orders/AlertMessages.php:189
+#, php-format
+msgid "LatinPay [Alerta]: El aviso de pago (ID de pago: %1$s) trae la referencia «%2$s», distinta de la del cobro («%3$s»). No se completa el pedido."
+msgstr ""
+
+#. translators: %s: ID del pago.
+#: src/Orders/AlertMessages.php:196
+#, php-format
+msgid "LatinPay [Alerta]: Pago recibido (ID de pago: %s) con la tienda desconectada de LatinPay."
+msgstr ""
+
+#. translators: %s: ID del aviso.
+#: src/Orders/AlertMessages.php:201
+#, php-format
+msgid "LatinPay [Alerta]: El aviso %s lleva más de 24 horas sin poder aplicarse a este pedido."
+msgstr ""
+
+#: src/Orders/AlertMessages.php:212
+msgid "No se pudo conectar con LatinPay al emitir el código de pago."
+msgstr ""
+
+#. translators: %s: motivo.
+#: src/Orders/AlertMessages.php:220
+#, php-format
+msgid "motivo: %s"
+msgstr ""
+
+#. translators: %s: código de estado HTTP.
+#: src/Orders/AlertMessages.php:224
+#, php-format
+msgid "HTTP %s"
+msgstr ""
+
+#: src/Orders/AlertMessages.php:229
+msgid "sin X-Request-Id"
+msgstr ""
+
+#: src/Orders/AttentionAdmin.php:38
+msgid "Requiere atención — LTP Payments"
+msgstr ""
+
+#: src/Orders/AttentionAdmin.php:39
+msgid "Alertas LTP Payments"
+msgstr ""
+
+#: src/Orders/AttentionAdmin.php:49
+msgid "No tienes permisos para ver esta página."
+msgstr ""
+
+#: src/Orders/AttentionAdmin.php:56
+msgid "LTP Payments — Requiere atención"
+msgstr ""
+
+#: src/Orders/AttentionAdmin.php:57
+msgid "Casos detectados localmente que requieren revisión manual del comerciante (pagos fuera de lo esperado, códigos vencidos sin confirmación, etc.). Este listado no realiza consultas externas a LatinPay."
+msgstr ""
+
+#: src/Orders/AttentionAdmin.php:62
+msgid "Alerta marcada como revisada."
+msgstr ""
+
+#. translators: %d: cantidad de casos abiertos.
+#: src/Orders/AttentionAdmin.php:66
+#, php-format
+msgid "Casos abiertos (%d)"
+msgstr ""
+
+#: src/Orders/AttentionAdmin.php:69
+msgid "No hay casos pendientes de atención."
+msgstr ""
+
+#: src/Orders/AttentionAdmin.php:74
+#: src/Orders/AttentionAdmin.php:114
+msgid "Tipo"
+msgstr ""
+
+#: src/Orders/AttentionAdmin.php:75
+#: src/Orders/AttentionAdmin.php:115
+msgid "Pedido"
+msgstr ""
+
+#: src/Orders/AttentionAdmin.php:76
+msgid "Detalles"
+msgstr ""
+
+#: src/Orders/AttentionAdmin.php:77
+msgid "Fecha (UTC)"
+msgstr ""
+
+#: src/Orders/AttentionAdmin.php:78
+msgid "Acción de revisión"
+msgstr ""
+
+#: src/Orders/AttentionAdmin.php:99
+msgid "Nota de auditoría..."
+msgstr ""
+
+#: src/Orders/AttentionAdmin.php:100
+msgid "Revisar"
+msgstr ""
+
+#: src/Orders/AttentionAdmin.php:110
+msgid "Últimos casos cerrados"
+msgstr ""
+
+#: src/Orders/AttentionAdmin.php:116
+msgid "Estado"
+msgstr ""
+
+#: src/Orders/AttentionAdmin.php:117
+msgid "Nota de revisión"
+msgstr ""
+
+#: src/Orders/AttentionAdmin.php:118
+msgid "Fecha revisión"
+msgstr ""
+
+#: src/Orders/AttentionAdmin.php:126
+msgid "Revisado"
+msgstr ""
+
+#: src/Orders/AttentionAdmin.php:126
+msgid "Resuelto"
+msgstr ""
+
+#: src/Orders/AttentionAdmin.php:141
+msgid "No tienes permisos para realizar esta acción."
+msgstr ""
+
+#: src/Orders/OrderLockdown.php:118
+msgid "El pedido tiene un código de cobro de LatinPay activo y no puede modificarse ni cancelarse."
+msgstr ""
+
+#. translators: 1: nuevo total del pedido, 2: monto del cobro vigente.
+#: src/Orders/OrderLockdown.php:173
+#, php-format
+msgid "LatinPay [Alerta]: Se modificó el importe del pedido (nuevo: %1$s, cobro activo: %2$s). El código de pago queda desajustado."
+msgstr ""
+
+#: src/Orders/OrderLockdown.php:193
+msgid "LatinPay [Alerta]: El pedido fue cerrado o cancelado mientras existía un código de cobro de LatinPay activo."
+msgstr ""
+
+#: src/Orders/OrderMetabox.php:38
+msgid "LatinPay — Cobro"
+msgstr ""
+
+#: src/Orders/OrderMetabox.php:64
+msgid "No se pudo identificar el pedido."
+msgstr ""
+
+#: src/Orders/OrderMetabox.php:70
+msgid "No hay cobro de LatinPay asociado a este pedido."
+msgstr ""
+
+#: src/Orders/OrderMetabox.php:78
+msgid "Estado del cobro:"
+msgstr ""
+
+#: src/Orders/OrderMetabox.php:81
+msgid "Código de pago:"
+msgstr ""
+
+#: src/Orders/OrderMetabox.php:84
+msgid "Monto emitido:"
+msgstr ""
+
+#: src/Orders/OrderMetabox.php:85
+msgid "Vencimiento:"
+msgstr ""
+
+#: src/Orders/OrderMetabox.php:88
+msgid "ID de cobro (Core):"
+msgstr ""
+
+#. translators: %s: monto del cobro vigente.
+#: src/Orders/OrderMetabox.php:95
+#, php-format
+msgid "Este pedido tiene un código de cobro vigente emitido por %s. No se permite editar el total ni cancelarlo mientras el código pueda ser pagado."
+msgstr ""
+
+#: src/Orders/OrderMetabox.php:101
+msgid "Nota: El plugin no emite reembolsos de dinero automáticamente. Los reembolsos se gestionan fuera del plugin."
+msgstr ""
+
+#: src/Orders/OrderMetabox.php:108
+msgid "Creando cobro..."
+msgstr ""
+
+#: src/Orders/OrderMetabox.php:109
+msgid "Activo (pendiente de pago)"
+msgstr ""
+
+#: src/Orders/OrderMetabox.php:110
+msgid "Pagado"
+msgstr ""
+
+#: src/Orders/OrderMetabox.php:111
+msgid "Borrado programado en LatinPay"
+msgstr ""
+
+#: src/Orders/OrderMetabox.php:112
+msgid "Vencido"
+msgstr ""
+
+#: src/Orders/OrderMetabox.php:113
+msgid "Anulado en LatinPay"
+msgstr ""
+
+#: src/Orders/OrderMetabox.php:114
+msgid "Reemplazado por otro pedido"
+msgstr ""
+
+#: src/Orders/OrderMetabox.php:115
+msgid "Desajustado (total modificado)"
+msgstr ""
+
+#: src/Orders/OrderScheduler.php:97
+msgid "LatinPay: El código de cobro venció sin confirmación de pago. El pedido se mantiene en espera para revisión manual."
+msgstr ""
+
+#: src/Orders/PayerDocument.php:48
+msgid "Debes ingresar tanto el tipo como el número de documento, o dejar ambos vacíos."
+msgstr ""
+
+#: src/Orders/PrivacyData.php:61
+#: src/Orders/PrivacyData.php:75
+#: src/Orders/PrivacyData.php:113
+msgid "Pagos con LatinPay"
+msgstr ""
+
+#: src/Orders/PrivacyData.php:99
+msgid "Tipo de documento (guardado en el pedido)"
+msgstr ""
+
+#: src/Orders/PrivacyData.php:102
+msgid "Número de documento (guardado en el pedido)"
+msgstr ""
+
+#. translators: %d: ID del pedido.
+#: src/Orders/PrivacyData.php:150
+#, php-format
+msgid "Pedido #%d: se conservan los datos del pagador enviados a LatinPay porque el cobro aún se está creando; se borran solos al confirmarse o vencer."
+msgstr ""
+
+#: src/Orders/PrivacyData.php:185
+msgid "Nombre enviado a LatinPay"
+msgstr ""
+
+#: src/Orders/PrivacyData.php:186
+msgid "Correo enviado a LatinPay"
+msgstr ""
+
+#: src/Orders/PrivacyData.php:187
+msgid "Teléfono enviado a LatinPay"
+msgstr ""
+
+#: src/Orders/PrivacyData.php:188
+msgid "Tipo de documento enviado a LatinPay"
+msgstr ""
+
+#: src/Orders/PrivacyData.php:189
+msgid "Número de documento enviado a LatinPay"
+msgstr ""
+
+#: src/Settings/ConnectionBlock.php:37
+msgid "Estado:"
+msgstr ""
+
+#: src/Settings/ConnectionBlock.php:39
+msgid "Cifrado:"
+msgstr ""
+
+#. translators: %d: minutos que le quedan a la conexión pendiente.
+#: src/Settings/ConnectionBlock.php:49
+#, php-format
+msgid "Conexión pendiente: termina la autorización en el Portal de LatinPay (queda %d minuto). Si el Portal te mostró un código, pégalo abajo."
+msgid_plural "Conexión pendiente: termina la autorización en el Portal de LatinPay (quedan %d minutos). Si el Portal te mostró un código, pégalo abajo."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Settings/ConnectionBlock.php:60
+msgid "Conectar con LatinPay"
+msgstr ""
+
+#: src/Settings/ConnectionBlock.php:61
+msgid "Reconectar"
+msgstr ""
+
+#: src/Settings/ConnectionBlock.php:67
+msgid "Desconectar"
+msgstr ""
+
+#: src/Settings/ConnectionBlock.php:71
+msgid "LatinPay se abre en otra pestaña. Al terminar la autorización, vuelve a esta pestaña: se actualiza sola."
+msgstr ""
+
+#: src/Settings/ConnectionBlock.php:74
+msgid "Desconectar solo afecta a esta tienda: deshabilita el método de pago y borra la llave guardada aquí, pero no revoca la credencial. Revócala desde tu Portal de LatinPay si ya no la usas."
+msgstr ""
+
+#: src/Settings/ConnectionBlock.php:92
+msgid "Código de autorización del Portal"
+msgstr ""
+
+#: src/Settings/ConnectionBlock.php:94
+msgid "Conectar con este código"
+msgstr ""
+
+#: src/Settings/Settings.php:42
+msgid "Ajustes"
+msgstr ""
+
+#: src/Settings/Settings.php:51
+#: src/Settings/Settings.php:52
+#: src/Settings/Settings.php:74
+msgid "LTP Payments"
+msgstr ""
+
+#: src/Settings/Settings.php:104
+msgid "Conexión"
+msgstr ""
+
+#: src/Settings/Settings.php:108
+msgid "Habilitar"
+msgstr ""
+
+#: src/Settings/Settings.php:110
+msgid "Habilitar LatinPay como método de pago"
+msgstr ""
+
+#: src/Settings/Settings.php:116
+msgid "Lo que ve el cliente al elegir cómo pagar."
+msgstr ""
+
+#: src/Settings/Settings.php:123
+msgid "Texto bajo el título en el checkout."
+msgstr ""
+
+#: src/Settings/Settings.php:128
+msgid "Vigencia del código (horas)"
+msgstr ""
+
+#: src/Settings/Settings.php:130
+msgid "Cuánto tiempo puede el cliente pagar con el código. De 1 a 72 horas."
+msgstr ""
+
+#: src/Settings/Settings.php:140
+msgid "Estado mientras espera el pago"
+msgstr ""
+
+#: src/Settings/Settings.php:142
+msgid "«En espera» es lo recomendado: WooCommerce cancela solo los pedidos «pendientes de pago» a los 60 minutos y el código de LatinPay dura más."
+msgstr ""
+
+#: src/Settings/Settings.php:146
+msgid "En espera (recomendado)"
+msgstr ""
+
+#: src/Settings/Settings.php:147
+msgid "Pendiente de pago"
+msgstr ""
+
+#: src/Settings/Settings.php:151
+msgid "Al desinstalar"
+msgstr ""
+
+#: src/Settings/Settings.php:153
+msgid "Borrar también los datos del plugin (cobros, pagos y eventos)"
+msgstr ""
+
+#: src/Settings/Settings.php:154
+msgid "La llave privada guardada se borra siempre. Los datos solo se borran si marcas esto."
+msgstr ""
+
+#: src/Settings/Settings.php:188
+msgid "La vigencia del código debe ser un número entero de horas, de 1 a 72."
+msgstr ""
+
+#: src/Settings/Settings.php:248
+msgid "LatinPay (código de pago)"
+msgstr ""
+
+#: src/Settings/Settings.php:253
+msgid "Paga con un código desde la app móvil, la banca por internet o el cajero de cualquier banco."
+msgstr ""

@@ -1,0 +1,127 @@
+/*
+ * LTP Payments for WooCommerce: el método de pago en el checkout.
+ * Los campos usan los componentes nativos de WooCommerce (bloques) y las filas del checkout clásico, así que toman el
+ * aspecto del tema. Aquí solo va lo propio: el logo junto al título y la fila de dos columnas.
+ */
+.lp-wc-label {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    width: 100%;
+    min-width: 0;
+}
+
+.lp-wc-label__logo {
+    display: block;
+    flex: 0 0 auto;
+    width: auto;
+    height: 20px;
+    max-width: 110px;
+    object-fit: contain;
+}
+
+.lp-wc__desc {
+    margin: 0 0 4px;
+}
+
+.lp-wc__hint {
+    margin: 8px 0 0;
+    font-size: 0.875em;
+    opacity: 0.85;
+}
+
+/* Tipo y número en una fila, como «Población» y «Región» en la dirección. */
+.lp-wc__row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 12px;
+}
+
+.lp-wc__row > .lp-wc__type,
+.lp-wc__row > .lp-wc__number {
+    flex: 1 1 calc(50% - 6px);
+    min-width: 0;
+    margin-top: 12px;
+}
+
+@media (max-width: 480px) {
+    .lp-wc__row > .lp-wc__type,
+    .lp-wc__row > .lp-wc__number {
+        flex-basis: 100%;
+    }
+
+    .lp-wc-label__logo {
+        height: 17px;
+    }
+}
+
+/*
+ * Opción de LatinPay en el checkout por bloques: solo bordes finos y suaves con los colores del logo (azul marino
+ * #00477e y celeste #03a2da). Sin fondos ni sombras. Solo esta opción: los demás métodos quedan como los dibuja el tema.
+ */
+.wc-block-components-radio-control-accordion-option:has(input[value="ltp_payments"]) {
+    --lp-navy: #00477e;
+    --lp-sky: #03a2da;
+    --lp-line: #d6e2ed;
+    border-radius: 10px;
+    box-shadow: inset 0 0 0 1px var(--lp-line);
+}
+
+.wc-block-components-radio-control-accordion-option--checked-option-highlighted:has(input[value="ltp_payments"]) {
+    box-shadow: inset 0 0 0 1px var(--lp-sky);
+}
+
+.wc-block-components-radio-control-accordion-option:has(input[value="ltp_payments"]) .wc-block-components-radio-control__input:checked {
+    border-color: var(--lp-navy);
+}
+
+.wc-block-components-radio-control-accordion-option:has(input[value="ltp_payments"]) .wc-block-components-radio-control__input:checked::before {
+    background: var(--lp-navy);
+}
+
+/* Los dos campos: borde de 1px suave; al escribir, el mismo borde en celeste. */
+.wc-block-components-radio-control-accordion-option .lp-wc .wc-blocks-components-select .wc-blocks-components-select__select,
+.wc-block-components-radio-control-accordion-option .lp-wc .wc-block-components-text-input input[type="text"],
+.wc-block-components-radio-control-accordion-option .lp-wc .wc-block-components-text-input input[type="text"]:focus-within {
+    border: 1px solid var(--lp-line);
+    border-radius: 8px;
+    box-shadow: none;
+    outline: none;
+}
+
+.wc-block-components-radio-control-accordion-option .lp-wc .wc-blocks-components-select .wc-blocks-components-select__select:focus,
+.wc-block-components-radio-control-accordion-option .lp-wc .wc-block-components-text-input input[type="text"]:focus {
+    border-color: var(--lp-sky);
+}
+
+/*
+ * Etiqueta del número a la misma altura que la de «Documento». Algunos temas (Astra) suben la etiqueta activa de los
+ * campos de texto del checkout a top: -2px y queda pegada al borde; se vuelve al top: 6px de WooCommerce, el mismo
+ * que usa la etiqueta del selector de al lado.
+ */
+.wc-block-components-radio-control-accordion-option .lp-wc .wc-block-components-text-input.is-active label {
+    top: 6px;
+}
+
+.lp-wc .wc-block-components-text-input.is-active label,
+.lp-wc .wc-blocks-components-select__label {
+    color: var(--lp-navy, #00477e);
+}
+
+.wc-block-components-radio-control-accordion-option .lp-wc .wc-block-components-text-input.has-error input[type="text"] {
+    border-color: #cc1818;
+}
+
+.lp-wc .wc-block-components-text-input.has-error label {
+    color: #cc1818;
+}
+
+/* Checkout clásico: logo junto al título del método. */
+.woocommerce-checkout .wc_payment_method.payment_method_ltp_payments > label img {
+    float: none;
+    display: inline-block;
+    max-height: 20px;
+    margin: 0 0 0 8px;
+    vertical-align: middle;
+}
